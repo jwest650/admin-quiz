@@ -591,6 +591,19 @@ body .right_col td .btn-xs.btn-warning:hover { background: #F05A1E; color: #FFFF
 body .right_col td .btn-xs.btn-default { background: #F1EEF7; color: var(--ui-text); }
 body .right_col td .btn-xs.btn-default:hover { background: #E4DEF0; }
 
+/* Row actions with a text label: sized to the words, not a 32px icon square */
+body .right_col .table .btn-xs.btn-label,
+body .right_col td .btn-xs.btn-label {
+    width: auto;
+    min-width: 0;
+    height: 30px;
+    padding: 0 12px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+}
+
 /* =====================================================================
  * Modals and alerts
  * ===================================================================== */

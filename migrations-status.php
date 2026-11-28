@@ -145,6 +145,20 @@ $migrations = array(
                 && has_column($conn, 'teacher_classes', 'grade');
         },
     ),
+    '013_school_applications' => array(
+        'needs' => 'schools',
+        'what' => 'school applications from the uquiz apply page',
+        'check' => function ($conn) {
+            return has_table($conn, 'school_applications');
+        },
+    ),
+    '014_school_application_roles' => array(
+        'needs' => 'school_applications',
+        'what' => 'apply as school admin, district admin or both',
+        'check' => function ($conn) {
+            return has_column($conn, 'school_applications', 'requested_role');
+        },
+    ),
 );
 
 $to_run = array();
