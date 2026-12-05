@@ -159,6 +159,20 @@ $migrations = array(
             return has_column($conn, 'school_applications', 'requested_role');
         },
     ),
+    '015_news_posts' => array(
+        'needs' => 'settings',
+        'what' => 'news / blog posts for the uquiz /news page',
+        'check' => function ($conn) {
+            return has_table($conn, 'news_posts');
+        },
+    ),
+    '016_news_engagement' => array(
+        'needs' => 'news_posts',
+        'what' => 'news authors, tags, view counts and newsletter subscribers',
+        'check' => function ($conn) {
+            return has_table($conn, 'news_subscribers') && has_column($conn, 'news_posts', 'view_count');
+        },
+    ),
 );
 
 $to_run = array();

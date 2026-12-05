@@ -49,7 +49,7 @@
         }
 
         if (!checkadmin($auth_username)) {
-            $pages = array('languages.php', 'users.php', 'monthly-leaderboard.php', 'send-notifications.php', 'user-accounts-rights.php', 'notification-settings.php', 'privacy-policy.php', 'school-provisioning.php');
+            $pages = array('languages.php', 'users.php', 'monthly-leaderboard.php', 'send-notifications.php', 'user-accounts-rights.php', 'notification-settings.php', 'privacy-policy.php', 'school-provisioning.php', 'news-posts.php', 'news-authors.php', 'news-subscribers.php');
             foreach ($pages as $page) {
                 if (basename($_SERVER['PHP_SELF']) == $page) {
                     exit("<center><h2 style='color:#fff;'><br><br><br><br><em style='color:#f7d701;' class='fas fa-exclamation-triangle fa-4x'></em><br><br>Access denied - You are not authorized to access this.</h2></center>");
@@ -217,6 +217,14 @@
                                 <li><a href="send-notifications.php"><em class="fas fa-bullhorn"></em> Send Notifications</a></li>
                                 <li><a href="user-accounts-rights.php"><em class="fas fa-key"></em> Accounts &amp; Rights</a></li>
                                 <li><a href="school-provisioning.php"><em class="fas fa-school"></em> School Provisioning</a></li>
+                                <li>
+                                    <a><em class="fas fa-newspaper"></em> News &amp; Blog<span class="fas fa-caret-down"></span></a>
+                                    <ul class="nav child_menu">
+                                        <li><a href="news-posts.php">Posts</a></li>
+                                        <li><a href="news-authors.php">Authors</a></li>
+                                        <li><a href="news-subscribers.php">Subscribers</a></li>
+                                    </ul>
+                                </li>
                                 <li>
                                     <a><em class="fas fa-cog"></em> Settings<span class="fas fa-caret-down"></span></a>
                                     <ul class="nav child_menu">
