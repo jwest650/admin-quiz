@@ -145,6 +145,13 @@ $migrations = array(
                 && has_column($conn, 'teacher_classes', 'grade');
         },
     ),
+    '012_junior_guess_word' => array(
+        'what' => 'junior guess-the-word categories, levels and words',
+        'check' => function ($conn) {
+            return has_table($conn, 'tbl_junior_guess_word_category') && has_table($conn, 'tbl_junior_guess_word_level')
+                && has_table($conn, 'tbl_junior_guess_word');
+        },
+    ),
     '013_school_applications' => array(
         'needs' => 'schools',
         'what' => 'school applications from the uquiz apply page',
