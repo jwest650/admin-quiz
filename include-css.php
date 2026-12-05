@@ -60,7 +60,12 @@
 
 <script src="https://cdn.ckeditor.com/ckeditor5/41.4.2/classic/ckeditor.js"></script>
 <script src="https://cdn.tiny.cloud/1/dx7xicw9gz94vrsgoy8ozyndkvoti1ejiu0ocnljaf2nyx5d/tinymce/7/tinymce.min.js" referrerpolicy="origin"></script>
-<script src="https://www.wiris.net/demo/plugins/tiny_mce/plugin.js"></script>
+<!-- The Wiris demo plugin (www.wiris.net/demo/plugins/tiny_mce/plugin.js) was loaded here. It is
+     written for TinyMCE 4 and calls tinymce.create(), which TinyMCE 7 (loaded just above, and the
+     one every editor uses) no longer has, so it threw "tinymce.create is not a function" on every
+     admin page. No editor enabled it. For maths formulas in TinyMCE 7 use the MathType plugin
+     (@wiris/mathtype-tinymce7) through external_plugins instead. -->
+
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/switchery/0.8.2/switchery.min.css" integrity="sha256-2kJr1Z0C1y5z0jnhr/mCu46J3R6Uud+qCQHA39i1eYo=" crossorigin="anonymous" />
